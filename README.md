@@ -42,5 +42,3 @@ Mecatrónica y computación en Guayaquil. Electrónica, firmware y Linux.
 ### Contacto
 
 [upcast.cat](https://upcast.cat) · [TikTok](https://www.tiktok.com/@upcast1322) · Discord `upcast13`
-
-<img src="https://ghchart.rshah.org/7FC8FF/Upcast132" alt="contribuciones" width="100%">
