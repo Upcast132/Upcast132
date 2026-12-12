@@ -18,7 +18,7 @@ Mecatrónica y computación en Guayaquil. Electrónica, firmware y Linux.
 ### Herramientas
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-111418?style=flat-square&logo=claude&logoColor=7fc8ff)
-![Codex](https://img.shields.io/badge/Codex-111418?style=flat-square&logo=openai&logoColor=7fc8ff)
+![Codex](https://img.shields.io/badge/Codex-111418?style=flat-square)
 ![VS Code](https://img.shields.io/badge/VS_Code-111418?style=flat-square&logo=vscodium&logoColor=7fc8ff)
 ![MCP](https://img.shields.io/badge/MCP-111418?style=flat-square&logo=modelcontextprotocol&logoColor=7fc8ff)
 ![Git](https://img.shields.io/badge/Git-111418?style=flat-square&logo=git&logoColor=7fc8ff)
@@ -41,4 +41,7 @@ Mecatrónica y computación en Guayaquil. Electrónica, firmware y Linux.
 
 ### Contacto
 
-[upcast.cat](https://upcast.cat) · [TikTok](https://www.tiktok.com/@upcast1322) · Discord `upcast13`
+[![Correo](https://img.shields.io/badge/contact@upcast.cat-111418?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMi41IiB5PSI1IiB3aWR0aD0iMTkiIGhlaWdodD0iMTQiIHJ4PSIyLjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdmYzhmZiIgc3Ryb2tlLXdpZHRoPSIyIi8%2BPHBhdGggZD0iTTMuNSA3LjUgMTIgMTMuNSAyMC41IDcuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2ZjOGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg%3D%3D)](mailto:contact@upcast.cat)
+[![GitHub](https://img.shields.io/badge/Upcast132-111418?style=flat-square&logo=github&logoColor=7fc8ff)](https://github.com/Upcast132)
+[![TikTok](https://img.shields.io/badge/@upcast1322-111418?style=flat-square&logo=tiktok&logoColor=7fc8ff)](https://www.tiktok.com/@upcast1322)
+![Discord](https://img.shields.io/badge/upcast13-111418?style=flat-square&logo=discord&logoColor=7fc8ff)
